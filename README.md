@@ -1,40 +1,40 @@
-<h1 align="left">Selam, ben Berker 👋</h1>
+### Berker
 
-**16 yaşında, Java ve C++ ile kod yazıyorum; şu an web tarafında gerçek kullanıcıları olan bir harita uygulaması geliştiriyorum.**
-<br>
-*16, writing Java & C++ — currently shipping a real-world, map-based web app.*
+Software developer working in **Java**, **C++** and **JavaScript**. I build practical tools around maps, data and real users.
 
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
-  <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet">
-  <img src="https://img.shields.io/badge/Cloudflare%20Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white" alt="Cloudflare Pages">
-</p>
+Currently shipping **GeoGözcü**, a citizen-science platform for mapping wildfire risk before fires start.
 
 ---
 
-## 🔥 GeoGözcü — yangın çıkmadan gör, bildir
+#### Featured project — [GeoGözcü](https://github.com/brkqxx/geogozcu)
 
-<a href="https://geogozcu.pages.dev"><img src="assets/geogozcu-ana.jpg" alt="GeoGözcü ana sayfa" width="100%"></a>
+[![GeoGözcü](assets/geogozcu-ana.jpg)](https://geogozcu.pages.dev)
 
-**EGEV 100. Yıl Anadolu Lisesi · TÜBİTAK projesi.** Gaziemir'de orman yangını riski taşıyan alanları gönüllülerle, yangın çıkmadan
-önce haritalayan bir vatandaş bilimi uygulaması.
+A web platform where volunteers report wildfire risks in Gaziemir, İzmir — dry vegetation, homes bordering the forest,
+blocked fire roads, missing hydrants — with a photo and a location. Every report is scored 0–100 with the same survey,
+so observations are comparable and can be prioritised. Built as a TÜBİTAK research project at EGEV 100. Yıl Anadolu Lisesi.
 
-- **Canlı harita:** fotoğraflı, konumlu bildirimler; her bildirim aynı sorularla 0–100 risk puanı alır.
-- **Girişsiz katılım:** sokağa asılan afişlerdeki QR kodu tarayan herkes hesap açmadan bildirim yapabilir ve “düzelmiş / hâlâ var” oyu verebilir.
-- **Güvenlik:** satır düzeyinde yetki kuralları (RLS), sunucu tarafı denetim, hız sınırları, içerik güvenlik politikası (CSP).
-- **Açık veri ve açık kaynak:** veriler Excel / CSV / GeoJSON olarak indirilebilir; kodun tamamı herkese açık.
+| | |
+|---|---|
+| **Frontend** | Vanilla JavaScript single-page app, Leaflet maps with clustering, GSAP motion, strict Content Security Policy |
+| **Backend** | Supabase — PostgreSQL with row-level security, server-side moderation and rate limiting, Edge Functions (Deno) |
+| **Participation** | Anonymous reporting and voting through QR posters, moderated before publication |
+| **Open data** | Excel, CSV and GeoJSON export; the full source and database setup are public |
+| **Hosting** | Cloudflare Pages, offline-capable service worker |
 
-<a href="https://geogozcu.pages.dev"><b>Siteyi aç →</b></a> &nbsp;·&nbsp; <a href="https://github.com/brkqxx/geogozcu"><b>Kaynak kod →</b></a>
+[Live site](https://geogozcu.pages.dev) · [Source](https://github.com/brkqxx/geogozcu) · [Changelog](https://github.com/brkqxx/geogozcu/blob/main/README.md)
 
-<a href="https://geogozcu.pages.dev/#/harita"><img src="assets/geogozcu-harita.jpg" alt="GeoGözcü harita ekranı" width="100%"></a>
-
-<sub>Leaflet · Supabase (PostgreSQL, Edge Functions) · GSAP · Cloudflare Pages · vanilla JavaScript</sub>
+[![GeoGözcü map view](assets/geogozcu-harita.jpg)](https://geogozcu.pages.dev/#/harita)
 
 ---
 
-<sub>📍 Gaziemir · 🌲 Ormanı yangından önce korumak için kod yazıyorum.</sub>
+#### Stack
+
+| | |
+|---|---|
+| **Languages** | Java · C++ · JavaScript · SQL · HTML/CSS |
+| **Web** | Leaflet · GSAP · Service Workers |
+| **Data & infrastructure** | PostgreSQL · Supabase · Cloudflare Pages · Git |
+
+<sub>Türkçe: Java, C++ ve JavaScript ile yazılım geliştiriyorum. Şu an Gaziemir'de orman yangını riskini yangın çıkmadan haritalayan
+TÜBİTAK projesi GeoGözcü'yü geliştiriyorum.</sub>
